@@ -23,6 +23,13 @@
 # number.pop(0)
 # print(number)
 
-number=[10,20,30,40,60,70]
-number.remove(30)
+# number=[10,20,30,40,60,70]
+# number.remove(30)
+# print(number)
+
+# change data using indexing and slicing
+number=[20,30,40,50,66,77,88]
+# number[3]=10
+number[-3:]=[60,70,80]
 print(number)
+
