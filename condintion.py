@@ -51,7 +51,7 @@
 #     if i%2==1:
 #         print(f"{i} is odd")
 
-student=["Vijay","Pavan","Varun","Vaibhav","Sujay","arun","kunal"]
+# student=["Vijay","Pavan","Varun","Vaibhav","Sujay","arun","kunal"]
 # for i in student:
 #     if i.startswith("V"):
 #         print(i)
@@ -69,8 +69,45 @@ student=["Vijay","Pavan","Varun","Vaibhav","Sujay","arun","kunal"]
 #          if   i==i.title():
 #             print(i)
 
-num=1
-if num%2==0:
-    print(f"{num} is even ")
-else:
-    print(f"{num} is odd")
+# num=1
+# if num%2==0:
+#     print(f"{num} is even ")
+# else:
+#     print(f"{num} is odd")
+
+# number=[1,2,-3,4,5,-6,7,8,-9,10]
+# square=[]
+# for i in number:
+#     if i>0:
+#         sq=i**2
+#         square.append(sq)
+# print(square)
+        
+
+# string='Nirajan waman'
+# lists=[]
+# for i in string:
+#     var=lists.pop(6)
+#     lists.append(i)
+# print(lists)
+
+# student=["Vijay","Pavan","Varun","Vaibhav","Sujay","arun","kunal"]
+# v=[]
+# for i in student:
+#     if i.startswith("V"):
+#         v.append(i)
+# print(v)
+
+# student=["Vijay","Pavan","Varun","Vaibhav","Sujay","arun","kunal"]
+# v=[]
+# print(len(student))
+# for i in student:
+#     if len(i)==5:
+#         v.append(i)
+# print(v)
+
+
+           
+
+
+        
