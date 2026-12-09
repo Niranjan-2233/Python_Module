@@ -49,20 +49,26 @@
 
 branch1={"data science","data analytic","muchine learning"}
 branch2={"data science","data analytic","power BI","AWS","C","C++"}
-x=branch1.intersection(branch2)
-print(x)
-# v=branch1.difference(branch2)
-# print(v)
+# x=branch1.intersection(branch2)
+# print(x)
+
+v=branch1.difference(branch2)
+print(v)
+
 # b=branch2.difference(branch1)
 # print(b)
+
 # branch1.update(branch2)
 # print(branch1)
-# branch1.difference_update(branch2)
+
+# branch1.difference_update(branch2) #remove the element that found in other set and update the set
 # print(branch1)
-# branch1.symmetric_difference_update(branch2)
-# print(branch1)
-branch1.intersection_update(branch2)
-print(branch1)
+
+branch1.symmetric_difference_update(branch2)
+print(branch1)#remove the common element and make a new set with remming elements in both
+
+# branch1.intersection_update(branch2)
+# print(branch1) #remove duplicate and make a new set with remming elements 
 
 # c1={1,2,3,4,5,6,7}
 # c2={1,2,3}
