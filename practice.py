@@ -44,11 +44,42 @@ else:
 # if num*5:
 #     print("True")
 
-num = 30
-if num*2:
-    print("True")
-elif num==30:
-    print("num==30")
-else:
-    print("False")
+# num = 30
+# if num*2:
+#     print("True")
+# elif num==30:
+#     print("num==30")
+# else:
+#     print("False")
 
+num=int(input("Enter the number: "))
+if num>0:
+    print(f"{num} is positive")
+elif num<0:
+    print(f"{num} is nagitive")
+else:
+    print(f"{num} is zero")
+
+if num%2==0:
+    print(f"{num} is even")
+else:
+    print(f"{num} is odd")
+if num%3==0 and num%5==0:
+    print(f"{num} is divisible by both 3 and 5.")
+else:
+    print(f"{num} is not divisible by both 3 and 5.")
+
+if num%3==0 and num%5==0:
+    print(f"{num} is divisible by both 3only or 5 only.")
+elif num%3==0:
+    print(f"{num} is divisible by 3 only")
+elif num%5==0:
+     print(f"{num} is divisible by 5 only")
+
+
+if len(str(abs(num)))==2:
+    print(f"{num} is two digit")
+elif len(str(abs(num)))==3:
+    print(f"{num} is three digit") 
+else:
+    print(f"{num} is other number")
