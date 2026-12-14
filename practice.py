@@ -158,33 +158,72 @@ else:
 
 
 
-prices=[]
-product=int(input("Enter number of products: "))
-for i in range(product):
-    price=int(input(f"Enter product price {i+1}: "))
-    prices.append(price)
-print(prices)
+# prices=[]
+# product=int(input("Enter number of products: "))
+# for i in range(product):
+#     price=int(input(f"Enter product price {i+1}: "))
+#     prices.append(price)
+# print(prices)
 
-high=prices[0]
-low=prices[0]
-avg=0
-above_avg=[]
-thousand=[]
-for x in prices:
-    if x>high:
-        high=x
-    elif x<low:
-        low=x
-total=sum(prices)
-a=total/len(prices)
-avg=a
-for y in prices:
-    if y>avg:
-        above_avg.append(y)
-    if y>1000:
-        thousand.append(y)           
-print(f"highest price: {high}")
-print(f"lowest price: {low}")
-print(f"avrage price:{avg}")
-print(f"above avrage list: {above_avg}")
-print(f"Products above ₹1000: {len(thousand)}")
+# high=prices[0]
+# low=prices[0]
+# avg=0
+# above_avg=[]
+# thousand=[]
+# for x in prices:
+#     if x>high:
+#         high=x
+#     elif x<low:
+#         low=x
+# total=sum(prices)
+# a=total/len(prices)
+# avg=a
+# for y in prices:
+#     if y>avg:
+#         above_avg.append(y)
+#     if y>1000:
+#         thousand.append(y)           
+# print(f"highest price: {high}")
+# print(f"lowest price: {low}")
+# print(f"avrage price:{avg}")
+# print(f"above avrage list: {above_avg}")
+# print(f"Products above ₹1000: {len(thousand)}")
+
+
+# x=[12,34,56,78]
+# # add
+# x.append(67)
+# # access
+# print(x[1])
+# # delete
+# x.remove(12)
+# print(x)
+# # update
+# x.extend([33,55,66,77])
+# print(x)
+
+# z={22,34,56,78,34,56,76,12,90,76}
+# # add
+# z.add(100)
+# print(z)
+# # update
+# z.update([12,33,45])
+# print(z)
+# #delete
+# z.remove(22)
+
+d={1:"Niranjan",'course':'Python','Duration':"5 months"}
+# access
+# print(d['course'])
+get=d.get('Duration')
+# update
+z=d['Duration']="4 month"
+d.update()
+
+# remove
+d.pop('course')
+print(d)
+
+# add
+d['Fee']=3000
+print(d)
