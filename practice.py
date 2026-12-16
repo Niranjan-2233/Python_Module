@@ -190,40 +190,153 @@ else:
 # print(f"Products above ₹1000: {len(thousand)}")
 
 
-# x=[12,34,56,78]
-# # add
-# x.append(67)
-# # access
-# print(x[1])
-# # delete
-# x.remove(12)
-# print(x)
-# # update
-# x.extend([33,55,66,77])
-# print(x)
 
-# z={22,34,56,78,34,56,76,12,90,76}
-# # add
-# z.add(100)
-# print(z)
-# # update
-# z.update([12,33,45])
-# print(z)
-# #delete
-# z.remove(22)
+# Stud_name=[]
+# Total_marks=[]
+# Percentages=[]
+# grades = []
+# results = []
+# user=int(input("How much student are in class: "))
+# for i in range(user):
+#     Student_name=input("Enter student name: ")
+#     Stud_name.append(Student_name)
+#     Python_marks=float(input("Enter python marks: "))
+#     SQL_marks=float(input("Enter SQL marks: "))
+#     PowerBI_marks=float(input("Enter Power BI marks: "))
 
-d={1:"Niranjan",'course':'Python','Duration':"5 months"}
-# access
-# print(d['course'])
-get=d.get('Duration')
-# update
-z=d['Duration']="4 month"
-d.update()
+#     # Calculate each student's total marks and percentage.
+#     total_marks=Python_marks+SQL_marks+PowerBI_marks
+#     Total_marks.append(total_marks)
+#     percentage=(total_marks/300)*100
+#     Percentages.append(percentage)
+#     print(f'''
+# Total marks: {total_marks}
+# Percentage: {percentage:.2f}%
+# ''')
 
-# remove
-d.pop('course')
-print(d)
+#     if Python_marks>=35 and  SQL_marks>=35 and PowerBI_marks>=35 and percentage>=90 :
+#         print("Grade: A+")
+#         grades.append('A+')
+#         results.append('Pass')
+#     elif Python_marks>=35 and  SQL_marks>=35 and PowerBI_marks>=35 and percentage>=80 :
+#         print("Grade: A")
+#         grades.append('A')
+#         results.append('Pass')
+#     elif Python_marks>=35 and  SQL_marks>=35 and PowerBI_marks>=35 and percentage>=70 :
+#         print("Grade: B")
+#         grades.append('B')
+#         results.append('Pass')
+#     elif Python_marks>=35 and  SQL_marks>=35 and PowerBI_marks>=35 and percentage>=60:
+#         print("Grade: C")
+#         grades.append('C')
+#         results.append('Pass')
+#     elif Python_marks<35 or  SQL_marks<35 or PowerBI_marks<35 or  percentage<60:
+#         print("Grade: Fail")
+#         grades.append('Fail')
+#         results.append('Fail')
+#     print('-'*70)
+# pass_std=0
+# fail_std=0
+# for p in results:
+#     if p=='Pass':
+#         pass_std=pass_std+1
+#     else:
+#         fail_std=fail_std+1
 
-# add
-d['Fee']=3000
-print(d)
+# print(f'''
+# Pass student: {pass_std}
+# Fail student: {fail_std}
+# ''')
+# class_avg=sum(Percentages)/user
+# print(f"Class average is: {class_avg:.2f}")
+
+# high = Percentages[0]
+# low = Percentages[0]
+
+# high_index = 0
+# low_index = 0
+
+# for i in range(len(Percentages)):
+#     if Percentages[i] > high:
+#         high = Percentages[i]
+#         high_index = i
+
+#     if Percentages[i] < low:
+#         low = Percentages[i]
+#         low_index = i
+
+# print(f"Highest-scoring student: {Stud_name[high_index]} - {high}%")
+# print(f"Lowest-scoring student: {Stud_name[low_index]} - {low}%")
+
+
+E_name=[]
+B_salary=[]
+Y_exp=[]
+Dept=[]
+Final_annual_salaries=[]
+fas=0
+user=int(input("How many employees are in the company: "))
+for information in range(user):
+    employee_name=input("Enter employee name: ")
+    E_name.append(employee_name)
+    Basic_salary=int(input("Enter Basic salary: "))
+    B_salary.append(Basic_salary)
+    Year_exp=int(input("Enter Year of experience: "))
+    Y_exp.append(Year_exp)
+    Department=input("Enter Department:")
+    Dept.append(Department)
+
+    # annual salary calculation
+    annual_salary=Basic_salary*12
+    print(f"Annal salary= {annual_salary}")
+
+    if Year_exp<2:
+        bonus=annual_salary*5/100
+    elif Year_exp>=2 and  Year_exp<5:
+        bonus=annual_salary*10/100
+    elif Year_exp>=5:
+        bonus=annual_salary*15/100
+
+    print(f"Bonus= {bonus} | final annual salary after adding the bonus= {annual_salary+bonus}")
+
+    avg=annual_salary+bonus
+    Final_annual_salaries.append(avg)
+    for a in Final_annual_salaries:
+        fas=fas+a
+avr=fas/user
+print(f"Average annualsalaries: {avr} ")
+
+high = B_salary[0]
+low = B_salary[0]
+
+high_index = 0
+low_index = 0
+for i in range(len(B_salary)):
+    if B_salary[i]>high:
+        high=B_salary[i]
+        high_index=i
+
+    if B_salary[i]<low:
+        low=B_salary[i]
+        low_index=i
+
+print(f"High Salary employ: {E_name[high_index]} | Salary: {high}Rs")
+print(f"Low Salary employ: {E_name[low_index]} | Salary: {low}Rs")
+print(f"Average Annual salary: {avg}")
+
+Earn_fifty=0
+for earn in B_salary:
+    if earn>50000:
+        Earn_fifty+=1
+print(f"employees earning more than ₹50,000 monthly: {Earn_fifty}")
+
+# Count employees in each department.
+unique_departments = ["IT", "HR", "Sales"]
+for u in unique_departments:
+    count=0
+    for d in Dept:
+        if u==d:
+            count=count+1
+    print(u,count)
+
+   
