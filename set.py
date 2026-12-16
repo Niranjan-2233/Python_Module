@@ -47,13 +47,13 @@
 # print(roll)
 
 
-branch1={"data science","data analytic","muchine learning"}
-branch2={"data science","data analytic","power BI","AWS","C","C++"}
+# branch1={"data science","data analytic","muchine learning"}
+# branch2={"data science","data analytic","power BI","AWS","C","C++"}
 # x=branch1.intersection(branch2)
 # print(x)
 
-v=branch1.difference(branch2)
-print(v)
+# v=branch1.difference(branch2)
+# print(v)
 
 # b=branch2.difference(branch1)
 # print(b)
@@ -64,8 +64,8 @@ print(v)
 # branch1.difference_update(branch2) #remove the element that found in other set and update the set
 # print(branch1)
 
-branch1.symmetric_difference_update(branch2)
-print(branch1)#remove the common element and make a new set with remming elements in both
+# branch1.symmetric_difference_update(branch2)
+# print(branch1)#remove the common element and make a new set with remming elements in both
 
 # branch1.intersection_update(branch2)
 # print(branch1) #remove duplicate and make a new set with remming elements 
@@ -78,3 +78,14 @@ print(branch1)#remove the common element and make a new set with remming element
 # print(c2.issubset(c1))
 # print(c2.issubset(c))
 
+# user_dict = {"name": "John", "active": True, "role": "admin"}
+
+# print(set(user_dict))
+
+x = [1, 2]
+
+y = [3, 4]
+
+x.append(y)
+
+print(len(x))
