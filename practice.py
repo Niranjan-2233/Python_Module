@@ -269,74 +269,267 @@ else:
 # print(f"Lowest-scoring student: {Stud_name[low_index]} - {low}%")
 
 
-E_name=[]
-B_salary=[]
-Y_exp=[]
-Dept=[]
-Final_annual_salaries=[]
-fas=0
-user=int(input("How many employees are in the company: "))
-for information in range(user):
-    employee_name=input("Enter employee name: ")
-    E_name.append(employee_name)
-    Basic_salary=int(input("Enter Basic salary: "))
-    B_salary.append(Basic_salary)
-    Year_exp=int(input("Enter Year of experience: "))
-    Y_exp.append(Year_exp)
-    Department=input("Enter Department:")
-    Dept.append(Department)
+# E_name=[]
+# B_salary=[]
+# Y_exp=[]
+# Dept=[]
+# Final_annual_salaries=[]
+# fas=0
+# user=int(input("How many employees are in the company: "))
+# for information in range(user):
+#     employee_name=input("Enter employee name: ")
+#     E_name.append(employee_name)
+#     Basic_salary=int(input("Enter Basic salary: "))
+#     B_salary.append(Basic_salary)
+#     Year_exp=int(input("Enter Year of experience: "))
+#     Y_exp.append(Year_exp)
+#     Department=input("Enter Department:")
+#     Dept.append(Department)
 
-    # annual salary calculation
-    annual_salary=Basic_salary*12
-    print(f"Annal salary= {annual_salary}")
+#     # annual salary calculation
+#     annual_salary=Basic_salary*12
+#     print(f"Annal salary= {annual_salary}")
 
-    if Year_exp<2:
-        bonus=annual_salary*5/100
-    elif Year_exp>=2 and  Year_exp<5:
-        bonus=annual_salary*10/100
-    elif Year_exp>=5:
-        bonus=annual_salary*15/100
+#     if Year_exp<2:
+#         bonus=annual_salary*5/100
+#     elif Year_exp>=2 and  Year_exp<5:
+#         bonus=annual_salary*10/100
+#     elif Year_exp>=5:
+#         bonus=annual_salary*15/100
 
-    print(f"Bonus= {bonus} | final annual salary after adding the bonus= {annual_salary+bonus}")
+#     print(f"Bonus= {bonus} | final annual salary after adding the bonus= {annual_salary+bonus}")
 
-    avg=annual_salary+bonus
-    Final_annual_salaries.append(avg)
-    for a in Final_annual_salaries:
-        fas=fas+a
-avr=fas/user
-print(f"Average annualsalaries: {avr} ")
+#     avg=annual_salary+bonus
+#     Final_annual_salaries.append(avg)
+#     for a in Final_annual_salaries:
+#         fas=fas+a
+# avr=fas/user
+# print(f"Average annualsalaries: {avr} ")
 
-high = B_salary[0]
-low = B_salary[0]
+# high = B_salary[0]
+# low = B_salary[0]
 
-high_index = 0
-low_index = 0
-for i in range(len(B_salary)):
-    if B_salary[i]>high:
-        high=B_salary[i]
-        high_index=i
+# high_index = 0
+# low_index = 0
+# for i in range(len(B_salary)):
+#     if B_salary[i]>high:
+#         high=B_salary[i]
+#         high_index=i
 
-    if B_salary[i]<low:
-        low=B_salary[i]
-        low_index=i
+#     if B_salary[i]<low:
+#         low=B_salary[i]
+#         low_index=i
 
-print(f"High Salary employ: {E_name[high_index]} | Salary: {high}Rs")
-print(f"Low Salary employ: {E_name[low_index]} | Salary: {low}Rs")
-print(f"Average Annual salary: {avg}")
+# print(f"High Salary employ: {E_name[high_index]} | Salary: {high}Rs")
+# print(f"Low Salary employ: {E_name[low_index]} | Salary: {low}Rs")
+# print(f"Average Annual salary: {avg}")
 
-Earn_fifty=0
-for earn in B_salary:
-    if earn>50000:
-        Earn_fifty+=1
-print(f"employees earning more than ₹50,000 monthly: {Earn_fifty}")
+# Earn_fifty=0
+# for earn in B_salary:
+#     if earn>50000:
+#         Earn_fifty+=1
+# print(f"employees earning more than ₹50,000 monthly: {Earn_fifty}")
 
-# Count employees in each department.
-unique_departments = ["IT", "HR", "Sales"]
-for u in unique_departments:
-    count=0
-    for d in Dept:
-        if u==d:
-            count=count+1
-    print(u,count)
+# # Count employees in each department.
+# unique_departments = ["IT", "HR", "Sales"]
+# for u in unique_departments:
+#     count=0
+#     for d in Dept:
+#         if u==d:
+#             count=count+1
+#     print(u,count)
 
-   
+
+
+'''
+Write a Python program that:
+1. Takes a student's name as input.
+2. Takes their age as input.
+3. Takes their percentage as input.
+4. Stores all three values in separate variables.
+5. Prints the values along with their data types using type().
+
+
+name=input("Enter your name: ")
+age=int(input("Enter your age: "))
+per=float(input("Enter percentage: "))
+print(type(name))   
+print(type(age))   
+print(type(per))   
+'''
+
+'''
+Write a Python program that takes two numbers from the user and performs:
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division
+5. Floor division
+6. Modulus
+7. Exponentiation
+
+num1=int(input("Enter number 1: "))
+num2=int(input("Enter number 2: "))
+print(f"""
+Addition: {num1+num2}
+Subtraction: {num1-num2}
+Multiplication: {num1*num2}
+Division: {num1/num2}
+Floor division: {num1//num2}
+Modulus: {num1%num2}
+Exponentiation: {num1**num2}
+""")
+'''
+
+'''
+Problem: Electricity Bill Calculator
+
+Write a Python program that accepts electricity units consumed and calculates the bill using these slabs:
+Units consumed	       Rate per unit
+First 100 units	            ₹2
+Next 100 units (101–200)	₹3
+Next 100 units (201–300)	₹5
+Above 300 units         	₹7
+Example: If consumption is 250 units:
+- First 100 × ₹2 = ₹200
+- Next 100 × ₹3 = ₹300
+- Next 50 × ₹5 = ₹250
+- Total bill = ₹750
+'''
+# Electricity_bill=int(input("Accepts electricity units: "))
+# total=0
+# first_slab = 100 * 2
+# second_slab = 100 * 3
+# third_slab = 50 * 5
+# total = first_slab + second_slab + third_slab
+
+# if Electricity_bill<=100:
+#     bill=Electricity_bill*2
+#     total+=bill
+# elif Electricity_bill>=101 and Electricity_bill<=200:
+#     bill=Electricity_bill*3
+#     total+=bill
+# elif Electricity_bill>=201 and Electricity_bill<=300:
+#     bill=Electricity_bill*5
+#     total+=bill
+# elif Electricity_bill>300:
+#     bill=Electricity_bill*7
+#     total+=bill
+
+# print(f"Total bill= {total}")
+
+
+'''
+Write a Python program that accepts an integer from the user and performs these tasks:
+1. Check whether the number is positive, negative or zero.
+2. Check whether it is even or odd.
+3. Check whether it is divisible by 3.
+4. Check whether it is divisible by 5.
+5. Check whether it is divisible by both 3 and 5.
+6. Count the total number of digits.
+
+
+user=int(input("Enter number: "))
+if user==0:
+    print("Number is zero")
+elif user>0:
+    print("Number is positive")
+elif user<0:
+    print("Number is negative")
+if user%2==0:
+    print("Number is even")
+else:
+    print("Number is odd")
+if user%3==0 and user%5==0:
+    print("divisible by both 3 and 5")
+elif user%3==0:
+    print("Divisible By 3")
+elif user%5==0:
+    print("Divisible by 5")
+
+a=len(str(abs(user)))
+print(f"total number of digits {a}") 
+'''
+
+'''
+Write a program that checks password strength.
+
+Requirements:
+
+A password must satisfy five conditions:
+1. At least 8 characters.
+2. At least one uppercase letter.
+3. At least one lowercase letter.
+4. At least one digit.
+5. At least one special character from @#$!%.
+'''
+# use=input("Enter your password: ")
+# count=0
+# uppercase=0
+# lowercase=0
+# digit=0
+# special=0
+# if len(use)>=8:
+#     count=1
+# for i in use:
+#     if i.istitle():
+#         uppercase=1
+#     elif i.islower():
+#         lowercase=1
+#     elif i.isnumeric():
+#         digit=1
+#     elif i in "@#$!%":
+#         special=1
+    
+# total=count+uppercase+lowercase+digit+special
+# if total==5:
+#     print("Strong")
+# elif total>=3 and total<=4:
+#     print("Moderate")
+# elif total<3:
+#     print("Weak")
+
+
+customer=int(input("how many products do you wants to purchase: "))
+pro_price=[]
+for i in range(customer):
+    product=int(input("Enter product price: "))
+    pro_price.append(product)
+
+total_price=0
+high=pro_price[0]
+lowest=pro_price[0]
+for i in pro_price:
+    total_price+=i
+    if i>high:
+        high=i
+    elif i<lowest:
+        lowest=i
+
+avg=total_price/customer
+a=[]
+for i in pro_price:
+    if i>avg:
+        a.append(i)
+
+count=0
+for x in pro_price:
+    if x>1000:
+        count+=1
+
+print(f'''
+Total price= {total_price}
+Highest price= {high}
+lowest price= {lowest}
+Avrage= {avg}
+Product above avrage= {a}
+More than 1000= {count}
+''')
+
+
+
+
+    
+        
+
+
