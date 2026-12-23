@@ -490,46 +490,225 @@ A password must satisfy five conditions:
 #     print("Weak")
 
 
-customer=int(input("how many products do you wants to purchase: "))
-pro_price=[]
-for i in range(customer):
-    product=int(input("Enter product price: "))
-    pro_price.append(product)
+# customer=int(input("how many products do you wants to purchase: "))
+# pro_price=[]
+# for i in range(customer):
+#     product=int(input("Enter product price: "))
+#     pro_price.append(product)
 
-total_price=0
-high=pro_price[0]
-lowest=pro_price[0]
-for i in pro_price:
-    total_price+=i
-    if i>high:
-        high=i
-    elif i<lowest:
-        lowest=i
+# total_price=0
+# high=pro_price[0]
+# lowest=pro_price[0]
+# for i in pro_price:
+#     total_price+=i
+#     if i>high:
+#         high=i
+#     elif i<lowest:
+#         lowest=i
 
-avg=total_price/customer
-a=[]
-for i in pro_price:
-    if i>avg:
-        a.append(i)
+# avg=total_price/customer
+# a=[]
+# for i in pro_price:
+#     if i>avg:
+#         a.append(i)
 
+# count=0
+# for x in pro_price:
+#     if x>1000:
+#         count+=1
+
+# print(f'''
+# Total price= {total_price}
+# Highest price= {high}
+# lowest price= {lowest}
+# Avrage= {avg}
+# Product above avrage= {a}
+# More than 1000= {count}
+# ''')
+
+
+'''
+Requirements
+1. Ask how many customers placed orders.
+2. For each customer, accept:
+   - Customer name
+   - Number of food items ordered
+   - Price of each food item
+3. Store customer names and their total order amounts in separate lists.
+4. Calculate the restaurant's total revenue.
+5. Find the highest-value order and the lowest-value order.
+6. Calculate the average order value.
+7. Display customers whose order value is above the average.
+8. Count customers whose order value is greater than ₹1,000.
+9. Calculate how many customers spent less than ₹500.
+10. Display the names of customers whose total order value is above ₹2,000.
+
+
+ask=int(input("Enter how many customers placed orders: "))
+c_name=[]
+oder_amount=[]
+for i in range(ask):
+    print("-"*70)
+    name=input("Enter your name: ")
+    print("-"*70)
+    food=int(input("Number of food orders: "))
+    c_name.append(name)
+    temp=0
+    for pri in range(food):
+         print("-"*70)
+         price=int(input("Price of each food item: "))
+         temp+=price
+    oder_amount.append(temp)
+
+print(oder_amount)
+print("-"*70)
+#  Calculate the restaurant's total revenue.
+total=0
+for t in oder_amount:
+    total+=t
+print(f"restaurant's total revenue: {total}")
+print("-"*70)
+#  Find the highest-value order and the lowest-value order
+highest_value=oder_amount[0]
+lowest_value=oder_amount[0]
+for i in oder_amount:
+
+    if i>highest_value:
+        highest_value=i
+    elif i<lowest_value:
+        lowest_value=i
+
+print(f"""
+highest-value order {highest_value}
+lowest-value order {lowest_value}
+""")
+
+print("-"*70)
+# Calculate the average order value.
+average=total/len(oder_amount)
+print(f"Average order value: {average}")
+
+#  Display customers whose order value is above the average.
+print("-"*70)
+for c in range(len(oder_amount)):
+    if oder_amount[c]>average:
+        print(f"Name of customer: {c_name[c]} | Amount: {oder_amount[c]}")
+    
+
+
+# Count customers whose order value is greater than ₹1,000.
+print("-"*70)
 count=0
-for x in pro_price:
+for x in oder_amount:
     if x>1000:
         count+=1
+print(f"customers whose order value is greater than ₹1,000: {count}")
 
-print(f'''
-Total price= {total_price}
-Highest price= {high}
-lowest price= {lowest}
-Avrage= {avg}
-Product above avrage= {a}
-More than 1000= {count}
-''')
+# Calculate how many customers spent less than ₹500.
+print("-"*70)
+less=0
+for l in oder_amount:
+    if l<500:
+        less+=1
+print(f"customers spent less than ₹500: {less}")
+
+# Display the names of customers whose total order value is above ₹2,000.
+print("-"*70)
+for b in range(len(oder_amount)):
+    if oder_amount[b]>2000:
+        print(f"{c_name[b]}  whose total order value is above ₹2,000 | Value: {oder_amount[b]} ")
+''' 
+
+
+'''
+Employee Payroll and Salary Analysis
+(Difficulty: Advanced)
+
+Real-world scenario: A company wants to calculate employee salaries and analyse its monthly payroll.
+Requirements
+1. Ask how many employees work in the company.
+2. Accept each employee's:
+   - Name
+   - Basic monthly salary
+   - Years of experience
+   - Department
+3. Store information in separate lists.
+4. Calculate annual salary for each employee.
+5. Apply experience-based bonuses:
+   - Experience ≥ 10 years: 20% of annual salary.
+   - Experience ≥ 5 years: 10% of annual salary.
+   - Experience below 5 years: 5% of annual salary.
+6. Calculate final annual salary after adding the bonus.
+7. Calculate total company annual payroll.
+8. Find the employee with the highest final annual salary.
+9. Find the employee with the lowest final annual salary.
+10. Calculate average final annual salary.
+11. Count employees whose final annual salary is above ₹5,00,000.
+12. Display employees whose experience is at least 5 years.
+ '''   
+ask=int(input("How much employee are working in company: "))
+e_name=[]
+e_salary=[]
+e_experince=[]
+e_dep=[]
+e_bonus=[]
+for i in range(ask):
+    name=input("Enter name: ")
+    e_name.append(name)
+    m_salary=int(input("Enter salary of employee: "))
+    e_salary.append(m_salary)
+    year_exp=int(input("Enter year of experince: "))
+    e_experince.append(year_exp)
+    dep=input("Enter Department: ")
+    e_dep.append(dep)
+    # Calculate annual salary for each employee.
+    print("-"*70)
+    annual=m_salary*12
+    print(f"annual salary: {annual}")
+    print("-"*70)
+
+
+    if year_exp >=20:
+            per=annual*20/100
+            final_s=annual+per
+            e_bonus.append(final_s)
+    elif year_exp >=10:
+            per=annual*10/100
+            final_s=annual+per
+            e_bonus.append(final_s)
+    elif year_exp<5:
+            per=annual*5/100
+            final_s=annual+per
+            e_bonus.append(final_s)
+    print(f"Experience based bonuses: {per} | Final salary: {final_s}")
+    print("-"*70)
+
+# Calculate total company annual payroll.
+annual_payroll=0
+for a in e_bonus:
+       annual_payroll+=a
+print(f"company total annual payroll: {annual_payroll} ")
+print("-"*70)
+
+# Find the employee with the highest final annual salary.
+e_name=['n','h','d','s','g']
+e_bonus=[11.2,22,33,44,55.4]
+highest=e_bonus[0]
+lowest=0
+for i in range(len(e_bonus)):
+       if e_bonus[i]>highest:
+              highest=i
+       elif e_bonus[i]<lowest:
+              lowest=i
+# print(f"employee with the highest final annual salary: {e_name[highest]}")
+# print(f"employee with the lowest final annual salary: {e_name[lowest]}")
+print(highest)
+print(lowest)
 
 
 
 
-    
-        
+
+
 
 
